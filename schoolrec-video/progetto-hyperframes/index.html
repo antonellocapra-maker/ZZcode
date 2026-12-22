@@ -36,10 +36,9 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#080c1c}
 #s7 .pill{left:auto;right:130px;bottom:105px}
 #s4 .pill{left:auto;right:130px}
 #s9{z-index:4}
-#e{position:absolute;left:0;right:0;top:120px;display:flex;flex-direction:column;align-items:center}
+#e{position:absolute;left:0;right:0;top:160px;display:flex;flex-direction:column;align-items:center}
 #e img{width:470px;height:auto}#e .brand{font-size:176px;margin-top:34px}
 #ww{display:flex;gap:42px;margin-top:52px;font-size:66px;font-weight:700}#ww b{font-weight:700}#ww b:last-child{color:#5cc8ff}
-#by{margin-top:44px;font-size:34px;color:#a9c8ff}
 #fade{z-index:9;background:#080c1c;opacity:0}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="50.5" data-width="1920" data-height="1080">
@@ -59,7 +58,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#080c1c}
 <div id="s8a" class="scene"><div class="frame r"><div class="cam"><video id="v-s8a" class="clip" src="assets/s8a.mp4" data-start="38.4" data-duration="2.45" muted playsinline></video></div></div><div class="pill r"><i></i>Fino al 4K</div></div>
 <div id="s8b" class="scene"><div class="frame r"><div class="cam"><video id="v-s8b" class="clip" src="assets/s8b.mp4" data-start="40.85" data-duration="0.9" muted playsinline></video></div></div><div class="pill r"><i></i>Fino al 4K</div></div>
 <div id="s8c" class="scene"><div class="frame r"><div class="cam"><video id="v-s8c" class="clip" src="assets/s8c.mp4" data-start="41.75" data-duration="1.2" muted playsinline></video></div></div><div class="pill r"><i></i>Fino al 4K</div></div>
-<div id="s9" class="clip" data-start="42.85" data-duration="7.65" data-track-index="4"><div id="e"><img id="el" src="assets/logo-schoolrec.png" alt=""/><div id="et" class="brand">School<span>Rec</span></div><div id="ww"><b>Registra.</b><b>Modifica.</b><b>Esporta.</b><b>Condividi!</b></div><div id="by">Un prodotto di DreamLab Education</div></div></div>
+<div id="s9" class="clip" data-start="42.85" data-duration="7.65" data-track-index="4"><div id="e"><img id="el" src="assets/logo-schoolrec.png" alt=""/><div id="et" class="brand">School<span>Rec</span></div><div id="ww"><b>Registra.</b><b>Modifica.</b><b>Esporta.</b><b>Condividi!</b></div></div></div>
 <audio id="musica" src="assets/musica.wav" data-start="0" data-duration="50.5" data-volume="0.16" data-fade-out="1.5" data-track-index="6"></audio>
 <audio id="voce" src="assets/voice.wav" data-start="0.8" data-duration="46.64" data-volume="1.1" data-track-index="7"></audio>
 <div id="fade" data-layout-allow-occlusion class="clip" data-start="49.5" data-duration="1" data-track-index="5"></div></div>
@@ -114,7 +113,6 @@ tl.to("#s8c",{opacity:0,duration:.2},42.75);
 tl.fromTo("#el",{opacity:0,scale:.4},{opacity:1,scale:1,duration:.7,ease:"back.out(1.7)"},42.88);
 tl.fromTo("#et",{opacity:0,y:36},{opacity:1,y:0,duration:.5,ease:"power3.out"},43.0);
 [43.85,44.82,45.82,46.7].forEach((t,i)=>tl.fromTo("#ww b:nth-child("+(i+1)+")",{opacity:0,y:34,scale:.8},{opacity:1,y:0,scale:1,duration:.4,ease:"back.out(1.8)"},t));
-tl.fromTo("#by",{opacity:0},{opacity:1,duration:.6},47.4);
 tl.to("#e",{scale:1.03,duration:6,ease:"none"},43.6);
 tl.fromTo("#fade",{opacity:0},{opacity:1,duration:.7,ease:"power1.in"},49.75);
 window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;tl.seek(0);

@@ -1,6 +1,7 @@
 # SchoolRec – video di presentazione
 
 - `SchoolRec-video-presentazione.mp4` – video finale (50,5 s, 1920×1080, musica + voice over)
+- `SchoolRec-sottotitoli-it.srt` – sottotitoli in italiano
 - `s2…s8c.mp4`, `lezione.mp4` – riprese di SchoolRec in uso, montate sui tempi del voice over
 - `logo-schoolrec.png`, `ragazzi.png`, `home.png` – immagini usate nel video
 - `musica.wav` – musica originale (generata con `music.py`, nessun campione esterno)

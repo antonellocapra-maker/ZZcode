@@ -1,0 +1,83 @@
+1
+00:00:00,800 --> 00:00:03,650
+Una lezione da spiegare,
+un esercizio da mostrare,
+
+2
+00:00:03,800 --> 00:00:05,400
+un progetto da raccontare.
+
+3
+00:00:05,700 --> 00:00:07,500
+Con SchoolRec diventa un video.
+
+4
+00:00:07,700 --> 00:00:11,200
+Scegli lo schermo, accendi webcam
+e microfono, e registra.
+
+5
+00:00:11,400 --> 00:00:13,800
+Quando hai finito,
+l'editor si apre da solo.
+
+6
+00:00:14,000 --> 00:00:15,640
+Ogni clic diventa un'animazione,
+
+7
+00:00:15,680 --> 00:00:19,100
+e lo zoom automatico porta
+lo sguardo proprio dove serve.
+
+8
+00:00:19,300 --> 00:00:21,700
+Il tuo volto resta accanto
+alla spiegazione:
+
+9
+00:00:21,860 --> 00:00:25,300
+scegli tu la forma, la posizione
+e quando farlo apparire.
+
+10
+00:00:25,450 --> 00:00:27,420
+Vuoi mettere in evidenza
+un dettaglio?
+
+11
+00:00:27,480 --> 00:00:30,100
+Riquadralo: SchoolRec lo segue
+mentre si muove.
+
+12
+00:00:30,250 --> 00:00:32,120
+C'è il nome o il viso
+di un alunno?
+
+13
+00:00:32,200 --> 00:00:33,600
+Lo sfochi in pochi clic.
+
+14
+00:00:33,770 --> 00:00:36,380
+Taglia, aggiungi testi,
+immagini e musica:
+
+15
+00:00:36,420 --> 00:00:38,400
+tutto su un'unica timeline.
+
+16
+00:00:38,560 --> 00:00:40,900
+Poi esporta,
+nel formato che preferisci.
+
+17
+00:00:41,060 --> 00:00:42,850
+E tutto resta sul tuo computer.
+
+18
+00:00:43,000 --> 00:00:47,900
+SchoolRec. Registra. Modifica.
+Esporta. Condividi!
