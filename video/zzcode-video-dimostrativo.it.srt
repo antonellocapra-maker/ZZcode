@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,750
+Questo è ZZcode:
+si programma a blocchi,
+
+2
+00:00:02,750 --> 00:00:06,000
+come in Scratch,
+ma si arriva molto più lontano.
+
+3
+00:00:06,210 --> 00:00:09,350
+Importi un video e diventa
+uno sprite da programmare.
+
+4
+00:00:09,560 --> 00:00:12,500
+Con la tavoletta grafica
+disegni nuovi costumi e,
+
+5
+00:00:12,580 --> 00:00:15,750
+con l'effetto cipolla,
+dai vita alle tue animazioni.
+
+6
+00:00:15,940 --> 00:00:21,100
+Con LEGO SPIKE e Arduino il codice
+esce dallo schermo e muove robot veri.
+
+7
+00:00:21,260 --> 00:00:23,660
+Poi esporti il progetto
+come programma,
+
+8
+00:00:23,740 --> 00:00:26,600
+per il computer,
+lo smartphone o il tablet.
+
+9
+00:00:30,720 --> 00:00:33,250
+ZZcode: dal mondo della scuola,
+
+10
+00:00:33,370 --> 00:00:36,500
+per la scuola.
+Sempre gratuito.
